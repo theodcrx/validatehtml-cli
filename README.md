@@ -39,6 +39,13 @@ Cursor, Windsurf, VS Code and any other MCP client:
 | `audit_page` | Every check on one deployed page: HTML, accessibility, meta tags, Open Graph, page weight | Yes |
 | `site_scan_link` | A link for you to scan a whole site in your browser | No |
 
+### Agent skill
+
+[`skills/validatehtml/SKILL.md`](skills/validatehtml/SKILL.md) tells an agent
+when to validate and how to read the result (fix errors, report warnings, never
+claim WCAG compliance). Copy the folder into `.claude/skills/` (or your agent's
+skills folder) next to the MCP server.
+
 ## Command line
 
 ```
